@@ -1,0 +1,16 @@
+body {
+    background-color: peachpuff;
+    text-align: center;
+}
+
+h1 {
+    color: blue;
+    font-size: 40px;
+    font-family: Arial;
+}
+
+p {
+    color: black;
+    text-align: left;
+
+}
